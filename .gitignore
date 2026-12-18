@@ -1,0 +1,20 @@
+# Executables built from snake.cpp
+/snake
+/snake.exe
+/a.out
+
+# C++ build and debug files
+/build/
+*.o
+*.obj
+*.dSYM/
+*.pdb
+*.ilk
+
+# Local editor and OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.DS_Store
+Thumbs.db
